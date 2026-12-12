@@ -32,7 +32,7 @@ export default function NavBar() {
     <nav className="navbar navbar-expand-lg fixed-top site-nav">
       <div className="container">
         <Link className="navbar-brand brand" to="/" onClick={close}>
-          Reel<span>Nook</span>
+          Movie<span>App</span>
         </Link>
         <button
           className="navbar-toggler"
