@@ -1,4 +1,4 @@
-# ReelNook
+# MovieApp
 
 Movie and TV discovery site: React + Bootstrap frontend, Django backend, TMDB data.
 
