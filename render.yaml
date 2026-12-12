@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: reelnook
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DJANGO_DEBUG
+        value: "0"
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: TMDB_READ_TOKEN
+        sync: false
+      - key: TMDB_API_KEY
+        sync: false
+      - key: TMDB_REGION
+        value: IN
